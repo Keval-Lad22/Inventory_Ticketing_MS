@@ -1,0 +1,10 @@
+.customCard{
+    width:100%;
+    max-width: 440px;
+    border-radius: 24px;
+    height:578px;
+}
+
+.roleButton{
+    width:45%;
+}
